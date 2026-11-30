@@ -1,0 +1,25 @@
+------ LATE FEE DETAILS ------
+CAR (TN01AB1234): Rs. 1000.00
+BIKE (TN02CD5678): Rs. 300.00
+VAN (KA03EF9012): Rs. 1600.00
+
+------ INSURANCE DETAILS ------
+Insurance amount: Rs. 1500.00
+Insurance amount: Rs. 500.00
+---------- RENTAL BILL ----------
+Customer ID       : 101
+Customer Name     : Arun
+Vehicle Type      : CAR
+Registration No.  : TN01AB1234
+Rental Days       : 3
+Daily Rate        : Rs. 2000.00
+Rental Charge     : Rs. 6000.00
+Late Days         : 1
+Late Fee          : Rs. 500.00
+Total Amount      : Rs. 6500.00
+---------------------------------
+------ AVAILABLE VEHICLES ------
+CAR | Registration: TN01AB1234 | Daily rate: Rs. 2000.0
+BIKE | Registration: TN02CD5678 | Daily rate: Rs. 800.0
+VAN | Registration: KA03EF9012 | Daily rate: Rs. 3000.0
+--------------------------------
