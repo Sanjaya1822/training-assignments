@@ -1,0 +1,23 @@
+* 16f12a2 (HEAD -> develop) docs: add setup note and sample report output
+* bd4819f docs: add assignment evidence and strategy recommendation
+* ce88beb Revert "fix: add monthly report total"
+* 0c45779 fix: add monthly report total
+*   36e0ef8 (tag: v1.0.0) merge: retain consistent report contract
+|\  
+| * 7357279 (feature/conflict-b) feat: adjust patient report layout
+* | 4a8b3dd merge: resolve three-file report conflict
+* | d0c4e09 (feature/conflict-a) feat: add patient display name
+|/  
+* 22eb672 (feature/report-header) feat: add reusable report header
+*   e30d166 merge: monthly discharge summary feature
+|\  
+| * a0cc939 (feature/monthly-discharge-summary) docs: document monthly discharge summary
+| * 302e844 feat: add monthly discharge summary output
+|/  
+* 296d03c docs: add release checklist
+* f38ca15 docs: describe develop workflow
+* fe51fe8 (main) docs: document monthly report requirements
+* bbcef6b feat: print sample monthly discharge summary
+* 966fe51 feat: add discharge report formatter
+* f24798f feat: add discharge record model
+* d8c7238 chore: initialise healthcare reporting repository
